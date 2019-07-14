@@ -1,0 +1,3 @@
+This project is an initiative to simplify the process of updating content on the main NUSSU commIT website by moving away from Wordpress and adopting an open source model for managing the website. It is based on Jekyll and built using the [Isomer Pages](https://www.isomer.gov.sg) framework.
+
+Please refer to the Isomer Pages website for documentation on how to configure pages on this website. Certain features specific to this website will be documented on this wiki instead.
